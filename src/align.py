@@ -30,6 +30,8 @@ import numpy as np
 from .haar_5pt import Haar5ptDetector, align_face_5pt
 
 
+import utils.transport
+import utils.session
 def _put_text(img, text: str, xy=(10, 30), scale=0.8, thickness=2):
     cv2.putText(img, text, xy, cv2.FONT_HERSHEY_SIMPLEX, scale, (255, 255, 255), thickness, cv2.LINE_AA)
 
